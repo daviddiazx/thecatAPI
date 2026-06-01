@@ -1,0 +1,9 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(234deg, #9eff93, #6be8cf);
+    height: 100vh;
+}
